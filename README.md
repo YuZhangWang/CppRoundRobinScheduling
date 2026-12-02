@@ -30,7 +30,7 @@
 | 原始目录 | `C&C++/73RoundRobinScheduling` |
 | 早期聚合仓库 | [`C-CPP-Demo`](https://github.com/YuZhangWang/C-CPP-Demo) |
 | 独立仓库 | [`CppRoundRobinScheduling`](https://github.com/YuZhangWang/CppRoundRobinScheduling) |
-| 配套博客 | [时间片轮转调度](https://yuzhang.wang/project-cpp-round-robin-scheduling/) |
+| 配套博客 | [时间片轮转调度](https://yuzhang.wang/232-cpp-round-robin-scheduling/) |
 
 ## 目录结构
 
@@ -137,7 +137,7 @@ void Insert(struct Pro* Head, struct Pro* S);
 
 ## 相关文章
 
-- 博客文章：[时间片轮转调度](https://yuzhang.wang/project-cpp-round-robin-scheduling/)
+- 博客文章：[时间片轮转调度](https://yuzhang.wang/232-cpp-round-robin-scheduling/)
 - GitHub 仓库：[CppRoundRobinScheduling](https://github.com/YuZhangWang/CppRoundRobinScheduling)
 - 项目总览：[YuZhangWang 的项目档案](https://yuzhang.wang/project/)
 
